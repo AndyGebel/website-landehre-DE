@@ -1,6 +1,8 @@
 # Landehre Homepage
 
-Statische Astro-Website für den Relaunch von Landehre Christian Peschel.
+Statische Astro-Website für den B2B-Relaunch von Landehre Christian Peschel.
+Die Startseite ist auf Koriandersamen-Pulver Charge 4075 für Non-Food-B2B-
+Anfragen ausgerichtet.
 
 ## Entwicklung
 
@@ -22,6 +24,14 @@ Hostinger-Default:
 - Build command: `npm run build`
 - Output directory: `dist`
 - Entry file: leer lassen
+
+## Formular
+
+Das Anfrageformular nutzt FormSubmit:
+
+- Action: `https://formsubmit.co/info@landehre.com`
+- Weiterleitung: `https://landehre.com/danke/`
+- Zweck: B2B-Anfragen zu Muster, TDS, Laborprotokoll, Gebinde und Staffelpreis
 
 ## Kontakt
 

@@ -16,4 +16,8 @@
     <loc>https://landehre.com/datenschutz/</loc>
     <priority>0.2</priority>
   </url>
+  <url>
+    <loc>https://landehre.com/danke/</loc>
+    <priority>0.1</priority>
+  </url>
 </urlset>

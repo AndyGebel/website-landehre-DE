@@ -1,0 +1,26 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const whatsappHref = "https://wa.me/4915142495353";
+---
+
+<BaseLayout
+  title="Anfrage erhalten - Landehre Christian Peschel"
+  description="Vielen Dank für Ihre B2B-Anfrage zu Koriandersamen-Pulver Charge 4075."
+  canonical="https://landehre.com/danke/"
+>
+  <section class="subpage-hero legal-hero thank-you-hero">
+    <div class="shell narrow">
+      <h1>Vielen Dank für Ihre Anfrage.</h1>
+      <p>
+        Ihre Anfrage zu Muster, TDS, Laborprotokoll oder Gebinde wurde
+        übermittelt. Landehre meldet sich zeitnah mit den passenden Unterlagen
+        und Informationen zur Verfügbarkeit.
+      </p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="/">Zur Startseite</a>
+        <a class="button button-whatsapp" href={whatsappHref}>Per WhatsApp ergänzen</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
