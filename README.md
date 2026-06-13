@@ -29,7 +29,8 @@ Hostinger-Default:
 
 Das Anfrageformular nutzt FormSubmit:
 
-- Action: `https://formsubmit.co/info@landehre.com`
+- Formular-Empfänger: `info@ibs-saxony.com`
+- Action: `https://formsubmit.co/info@ibs-saxony.com`
 - Weiterleitung: `https://landehre.com/danke/`
 - Zweck: B2B-Anfragen zu Muster, TDS, Laborprotokoll, Gebinde und Staffelpreis
 

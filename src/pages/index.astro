@@ -2,6 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 
 const email = "info@landehre.com";
+const formRecipient = "info@ibs-saxony.com";
 const phoneDisplay = "+49 1514 2495353";
 const phoneHref = "tel:+4915142495353";
 const whatsappHref = "https://wa.me/4915142495353";
@@ -321,7 +322,7 @@ const lwbFacts = [
 
       <form
         class="inquiry-form"
-        action="https://formsubmit.co/info@landehre.com"
+        action={`https://formsubmit.co/${formRecipient}`}
         method="POST"
       >
         <input type="hidden" name="_subject" value="B2B-Anfrage Koriandersamen-Pulver Charge 4075" />
@@ -398,7 +399,7 @@ const lwbFacts = [
         </label>
         <label class="privacy-check full-field">
           <input type="checkbox" name="datenschutz" required value="akzeptiert" />
-          <span>Ich bin einverstanden, dass meine Angaben zur Bearbeitung der B2B-Anfrage per FormSubmit an Landehre übermittelt werden.</span>
+          <span>Ich bin einverstanden, dass meine Angaben zur Bearbeitung der B2B-Anfrage per FormSubmit an die hinterlegte Formularadresse übermittelt werden.</span>
         </label>
         <div class="form-actions">
           <button class="button button-primary" type="submit">Muster & TDS anfragen</button>
