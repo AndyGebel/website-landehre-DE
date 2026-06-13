@@ -10,12 +10,12 @@ interface Props {
 const {
   title,
   description,
-  canonical = "https://landehre.com/",
+  canonical = "https://landehre.de/",
 } = Astro.props;
 
 const phoneDisplay = "+49 1514 2495353";
 const phoneHref = "tel:+4915142495353";
-const email = "info@landehre.com";
+const email = "info@landehre.de";
 const whatsappHref = "https://wa.me/4915142495353";
 ---
 
@@ -35,7 +35,7 @@ const whatsappHref = "https://wa.me/4915142495353";
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content="https://landehre.com/images/b2b/packaging-lineup-placeholder.webp" />
+    <meta property="og:image" content="https://landehre.de/images/b2b/packaging-lineup-placeholder.webp" />
     <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>

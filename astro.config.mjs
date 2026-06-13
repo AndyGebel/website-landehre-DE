@@ -1,6 +1,6 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: "https://landehre.com",
+  site: "https://landehre.de",
   output: "static",
 });

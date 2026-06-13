@@ -1,6 +1,6 @@
-# Landehre Homepage
+# Landehre Homepage landehre.de
 
-Statische Astro-Website für den B2B-Relaunch von Landehre Christian Peschel.
+Statische Astro-Website für `landehre.de` und den B2B-Relaunch von Landehre Christian Peschel.
 Die Startseite ist auf Koriandersamen-Pulver Charge 4075 für Non-Food-B2B-
 Anfragen ausgerichtet.
 
@@ -25,17 +25,21 @@ Hostinger-Default:
 - Output directory: `dist`
 - Entry file: leer lassen
 
-## Formular
+## Domain und Formular
+
+Dieses Repository ist der Deploy-Stand für `https://landehre.de`. `landehre.com`
+ist ein separater Webauftritt und darf in Canonicals, Sitemap, Formular-Redirects
+und Kontaktlinks nicht als Ziel für diese Seite verwendet werden.
 
 Das Anfrageformular nutzt FormSubmit:
 
-- Formular-Empfänger: `info@ibs-saxony.com`
-- Action: `https://formsubmit.co/info@ibs-saxony.com`
-- Weiterleitung: `https://landehre.com/danke/`
+- Formular-Empfänger: `info@landehre.de`
+- Action: `https://formsubmit.co/info@landehre.de`
+- Weiterleitung: `https://landehre.de/danke/`
 - Zweck: B2B-Anfragen zu Muster, TDS, Laborprotokoll, Gebinde und Staffelpreis
 
 ## Kontakt
 
-- E-Mail: `info@landehre.com`
+- E-Mail: `info@landehre.de`
 - Telefon: `+49 1514 2495353`
 - WhatsApp: `https://wa.me/4915142495353`

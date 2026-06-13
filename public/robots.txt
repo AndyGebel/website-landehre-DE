@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://landehre.com/sitemap.xml
+Sitemap: https://landehre.de/sitemap.xml
