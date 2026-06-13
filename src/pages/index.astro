@@ -6,6 +6,12 @@ const formRecipient = "info@landehre.de";
 const phoneDisplay = "+49 1514 2495353";
 const phoneHref = "tel:+4915142495353";
 const whatsappHref = "https://wa.me/4915142495353";
+const imageWidths = [480, 768, 1200];
+
+const b2bImage = (name: string) => ({
+  src: `/images/b2b/${name}-768.webp`,
+  srcset: imageWidths.map((width) => `/images/b2b/${name}-${width}.webp ${width}w`).join(", "),
+});
 
 const trustBadges = [
   "Charge 4075",
@@ -19,31 +25,31 @@ const trustBadges = [
 
 const productPhotos = [
   {
-    src: "/images/b2b/powder-macro-placeholder.webp",
+    image: b2bImage("powder-macro-placeholder"),
     title: "Pulver-Makro",
     text: "Körnung und Pulverstruktur als Beispielaufnahme.",
     alt: "Makroaufnahme von gemahlenem Koriandersamen-Pulver",
   },
   {
-    src: "/images/b2b/powder-spoon-placeholder.webp",
+    image: b2bImage("powder-spoon-placeholder"),
     title: "Haptik & Muster",
     text: "Pulver auf Löffel und Handschuh für Materialgefühl.",
     alt: "Koriandersamen-Pulver auf Löffel und Handschuh",
   },
   {
-    src: "/images/b2b/packaging-lineup-placeholder.webp",
+    image: b2bImage("packaging-lineup-placeholder"),
     title: "1-25 kg Gebinde",
     text: "Testgebinde, Kleinserie und Produktionssack.",
     alt: "Beispielhafte Gebinde für Koriandersamen-Pulver",
   },
   {
-    src: "/images/b2b/pallet-storage-placeholder.webp",
+    image: b2bImage("pallet-storage-placeholder"),
     title: "Lager & Palette",
     text: "Ordentliche Ware für größere Serienmengen.",
     alt: "Beispielhafte Palettenlagerung von Rohstoffgebinden",
   },
   {
-    src: "/images/b2b/tds-lab-documents-placeholder.webp",
+    image: b2bImage("tds-lab-documents-placeholder"),
     title: "TDS & Labor",
     text: "Unterlagen für Einkauf und Produktentwicklung.",
     alt: "Beispielhaftes TDS- und Laborprotokoll-Mockup",
@@ -108,6 +114,8 @@ const lwbFacts = [
   ["125 ha", "Sonderkulturen"],
   ["Sachsen", "Herkunft & Ansprechpartner"],
 ];
+
+const heroImage = b2bImage("packaging-lineup-placeholder");
 ---
 
 <BaseLayout
@@ -134,9 +142,13 @@ const lwbFacts = [
 
       <div class="hero-product-panel" aria-label="Produktbeispiel Koriandersamen-Pulver">
         <img
-          src="/images/b2b/packaging-lineup-placeholder.webp"
+          src={heroImage.src}
+          srcset={heroImage.srcset}
+          sizes="(max-width: 719px) calc(100vw - 32px), (max-width: 979px) 50vw, 520px"
           width="1456"
           height="1024"
+          fetchpriority="high"
+          decoding="async"
           alt="Beispielhafte 1 kg, 10 kg und 25 kg Gebinde für Koriandersamen-Pulver Charge 4075"
         />
         <div class="hero-proof-card">
@@ -160,7 +172,16 @@ const lwbFacts = [
       <div class="photo-grid">
         {productPhotos.map((photo) => (
           <figure class="photo-card">
-            <img src={photo.src} width="1456" height="1024" alt={photo.alt} loading="lazy" />
+            <img
+              src={photo.image.src}
+              srcset={photo.image.srcset}
+              sizes="(max-width: 719px) calc(100vw - 32px), (max-width: 979px) calc((100vw - 72px) / 2), 360px"
+              width="1456"
+              height="1024"
+              alt={photo.alt}
+              loading="lazy"
+              decoding="async"
+            />
             <figcaption>
               <strong>{photo.title}</strong>
               <span>{photo.text}</span>
@@ -241,17 +262,21 @@ const lwbFacts = [
 
   <section class="section section-dark" id="betrieb">
     <div class="shell producer-grid">
-      <div class="about-media video-frame">
-        <iframe
-          width="560"
-          height="315"
-          src="https://www.youtube-nocookie.com/embed/9fMt_pX1QQI?si=qHtLm5HYLZThTtxs"
-          title="Imagevideo LWB Landehre Christian Peschel"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen>
-        </iframe>
+      <div class="about-media video-frame" data-youtube-lite data-youtube-id="9fMt_pX1QQI">
+        <button class="youtube-lite-button" type="button" data-youtube-trigger aria-label="Imagevideo von LWB Landehre Christian Peschel laden">
+          <img
+            src="/images/agrarservice-hero-claas.webp"
+            width="1456"
+            height="1024"
+            loading="lazy"
+            decoding="async"
+            alt=""
+          />
+          <span class="youtube-lite-overlay" aria-hidden="true">
+            <span class="play-mark"></span>
+            <span class="video-caption">Imagevideo laden</span>
+          </span>
+        </button>
       </div>
       <div>
         <h2>LWB Landehre Christian Peschel</h2>
@@ -422,4 +447,26 @@ const lwbFacts = [
       </div>
     </div>
   </section>
+  <script is:inline>
+    document.addEventListener("click", (event) => {
+      const trigger = event.target instanceof Element
+        ? event.target.closest("[data-youtube-trigger]")
+        : null;
+      if (!trigger) return;
+
+      const frame = trigger.closest("[data-youtube-lite]");
+      const videoId = frame?.dataset.youtubeId;
+      if (!frame || !videoId) return;
+
+      const iframe = document.createElement("iframe");
+      iframe.width = "560";
+      iframe.height = "315";
+      iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1`;
+      iframe.title = "Imagevideo LWB Landehre Christian Peschel";
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
+      iframe.allowFullscreen = true;
+      frame.replaceChildren(iframe);
+    });
+  </script>
 </BaseLayout>
