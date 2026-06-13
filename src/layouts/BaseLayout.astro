@@ -1,0 +1,105 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description: string;
+  canonical?: string;
+}
+
+const {
+  title,
+  description,
+  canonical = "https://landehre.com/",
+} = Astro.props;
+
+const phoneDisplay = "+49 1514 2495353";
+const phoneHref = "tel:+4915142495353";
+const email = "info@landehre.com";
+const whatsappHref = "https://wa.me/4915142495353";
+---
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content="https://landehre.com/images/agrarservice-hero-claas.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+    <header class="site-header" data-site-header>
+      <div class="shell header-inner">
+        <a class="brand" href="/" aria-label="Landehre Startseite">
+          <img src="/images/logo-large.webp" width="96" height="96" alt="Landehre Logo" />
+          <span>
+            <strong>Landehre</strong>
+            <small>Christian Peschel</small>
+          </span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Hauptnavigation">
+          <a href="/#koriander-2025">Koriander 2025</a>
+          <a href="/#branchen">Hersteller</a>
+          <a href="/#betrieb">Betrieb</a>
+          <a href="/#anfrage">Anfrage</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="phone-link" href={phoneHref}>{phoneDisplay}</a>
+          <a class="button button-small button-whatsapp" href={whatsappHref}>WhatsApp</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-grid">
+        <div>
+          <a class="footer-brand" href="/">
+            <img src="/images/logo-medium.webp" width="64" height="64" alt="Landehre Logo" />
+            <span>Landehre Christian Peschel</span>
+          </a>
+          <p>
+            Sächsischer Landwirtschaftsbetrieb mit Koriander, Kümmel, Anis und
+            Leindotter für gewerbliche Abnehmer.
+          </p>
+        </div>
+        <div>
+          <h2>Kontakt</h2>
+          <ul class="plain-list">
+            <li><a href={`mailto:${email}`}>{email}</a></li>
+            <li><a href={phoneHref}>{phoneDisplay}</a></li>
+            <li><a href={whatsappHref}>Gewürze per WhatsApp anfragen</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Navigation</h2>
+          <ul class="plain-list">
+            <li><a href="/#koriander-2025">Koriander Ernte 2025</a></li>
+            <li><a href="/#branchen">Herstellerbranchen</a></li>
+            <li><a href="/#anfrage">B2B-Anfrage senden</a></li>
+            <li><a href="/angebote/">Weitere Angebote</a></li>
+            <li><a href="/impressum/">Impressum</a></li>
+            <li><a href="/datenschutz/">Datenschutz</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

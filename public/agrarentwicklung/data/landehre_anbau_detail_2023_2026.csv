@@ -1,0 +1,148 @@
+﻿year,id,schlag,ha,code,kultur,category,source_status
+2023,finanzanalyse-kuemmel,nicht einzeln ausgewiesen,3.0,654.0,Kuemmel,Gewuerzproduktion,Finanzanalyse Ist-Zustand 2023/2024
+2023,finanzanalyse-anis,nicht einzeln ausgewiesen,3.0,656.0,Anis,Gewuerzproduktion,Finanzanalyse Ist-Zustand 2023/2024
+2023,finanzanalyse-koriander,nicht einzeln ausgewiesen,5.0,657.0,Koriander,Gewuerzproduktion,Finanzanalyse Ist-Zustand 2023/2024
+2023,finanzanalyse-sonstige,nicht einzeln ausgewiesen,51.0,,Sonstige Kulturen,Sonstige Flaechen,Finanzanalyse Ist-Zustand 2023/2024
+2024,1,10 __ 0,0.2224,549.0,549 - Stilllegung für Naturschutz und Landschaftspflege (5-Jahresprogramm) (auf AL),Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,10,18 __ 0,4.6867,657.0,657 - Koriander,Gewuerzproduktion,Agrarantrag / Flaechenverzeichnis
+2024,11,19 __ 0,0.2643,549.0,549 - Stilllegung für Naturschutz und Landschaftspflege (5-Jahresprogramm) (auf AL),Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,12,20 __ 0,3.3511,115.0,115 - Winterweichweizen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,13,22 __ 0,0.2427,549.0,549 - Stilllegung für Naturschutz und Landschaftspflege (5-Jahresprogramm) (auf AL),Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,15,3 __ 0,2.3114,121.0,"121 - Winterroggen, Winter-Waldstaudenroggen",Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,16,5 __ 0,1.7808,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,17,6 __ 0,2.0309,156.0,156 - Wintertriticale,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,18,7 __ 0,0.7896,122.0,"122 - Sommerroggen, Sommer-Waldstaudenroggen",Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,19,8 __ 0,3.203,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,2,11 __ 0,0.5392,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,20,9 __ 0,1.0424,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,21,12-1,3.4156,182.0,182 - Buchweizen,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2024,22,12-2,0.4451,182.0,182 - Buchweizen,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2024,23,14-1,3.8803,121.0,"121 - Winterroggen, Winter-Waldstaudenroggen",Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,24,14-2,0.8219,122.0,"122 - Sommerroggen, Sommer-Waldstaudenroggen",Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,25,6-1,1.5098,122.0,"122 - Sommerroggen, Sommer-Waldstaudenroggen",Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,26,6-2,1.6199,634.0,"634 - Möhre (Möhre/Karotte, Futtermöhre)",Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2024,27,31-0,2.6136,157.0,157 - Sommertriticale,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,28,33-0,2.4634,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,29,28-1,0.167,591.0,591 - Ackerland aus der Erzeugung genommen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,3,113 __ 0,0.0972,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,30,32-0,0.8943,591.0,591 - Ackerland aus der Erzeugung genommen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,31,34-0,1.0328,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,32,36-0,2.3086,132.0,132 - Sommergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,33,35-0,0.7466,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,34,38-0,11.3026,230.0,"230 - Lupinen (Süßlupine, weiße Lupine, blaue/schmalblättrige Lupine, gelbe Lupine, Anden-Lupine)",Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2024,35,26-0,6.6388,122.0,"122 - Sommerroggen, Sommer-Waldstaudenroggen",Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,36,37-0,0.5849,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,37,38-1,2.8451,182.0,182 - Buchweizen,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2024,38,39-0,0.7128,182.0,182 - Buchweizen,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2024,39,40-0,8.4751,115.0,115 - Winterweichweizen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,4,12 __ 0,1.2472,654.0,654 - Kümmel ,Gewuerzproduktion,Agrarantrag / Flaechenverzeichnis
+2024,40,41-0,1.949,182.0,182 - Buchweizen,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2024,41,42-0,2.4873,182.0,182 - Buchweizen,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2024,42,01-0,0.3511,121.0,"121 - Winterroggen, Winter-Waldstaudenroggen",Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,5,13 __ 0,1.4656,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,6,14 __ 0,3.1164,156.0,156 - Wintertriticale,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,7,15 __ 0,6.7107,122.0,"122 - Sommerroggen, Sommer-Waldstaudenroggen",Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,8,16 __ 0,0.7003,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2024,9,17 __ 0,0.3425,422.0,422 - Kleegras,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,1,10 __ 0,0.2224,549.0,549 - Stilllegung für Naturschutz und Landschaftspflege (5-Jahresprogramm) (auf AL),Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,10,18 __ 0,4.6867,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,11,19 __ 0,0.2643,549.0,549 - Stilllegung für Naturschutz und Landschaftspflege (5-Jahresprogramm) (auf AL),Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,12,20 __ 0,3.3511,132.0,132 - Sommergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,13,22 __ 0,0.2427,549.0,549 - Stilllegung für Naturschutz und Landschaftspflege (5-Jahresprogramm) (auf AL),Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,14,3 __ 0,1.9551,411.0,411 - Silomais (als Hauptfutter),Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,15,5 __ 0,1.7808,654.0,654 - Kümmel ,Gewuerzproduktion,Agrarantrag / Flaechenverzeichnis
+2025,17,7 __ 0,0.7896,411.0,411 - Silomais (als Hauptfutter),Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,2,11 __ 0,0.5392,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,20,12-1,3.4156,423.0,"423 - Luzerne, Hopfenklee/Gelbklee, Bastardluzerne/Sandluzerne",Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,21,12-2,0.4451,654.0,654 - Kümmel ,Gewuerzproduktion,Agrarantrag / Flaechenverzeichnis
+2025,26,31-0,2.6136,121.0,"121 - Winterroggen, Winter-Waldstaudenroggen",Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,27,33-0,2.4634,654.0,654 - Kümmel ,Gewuerzproduktion,Agrarantrag / Flaechenverzeichnis
+2025,28,28-1,0.167,591.0,591 - Ackerland aus der Erzeugung genommen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,29,32-0,0.8943,591.0,591 - Ackerland aus der Erzeugung genommen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,3,113 __ 0,0.1021,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,30,34-0,0.9356,182.0,182 - Buchweizen,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2025,31,36-0,2.3085,654.0,654 - Kümmel ,Gewuerzproduktion,Agrarantrag / Flaechenverzeichnis
+2025,32,35-0,0.7466,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,33,38-0,11.3026,657.0,657 - Koriander,Gewuerzproduktion,Agrarantrag / Flaechenverzeichnis
+2025,34,26-0,6.6388,654.0,654 - Kümmel ,Gewuerzproduktion,Agrarantrag / Flaechenverzeichnis
+2025,35,37-0,0.5849,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,36,38-1,2.8451,210.0,"210 - Erbsen (Markerbse, Schalerbse, Zuckererbse, Futtererbse, Peluschke)",Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,37,39-0,0.7128,132.0,132 - Sommergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,38,40-0,8.4688,210.0,"210 - Erbsen (Markerbse, Schalerbse, Zuckererbse, Futtererbse, Peluschke)",Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,39,41-0,3.1827,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,4,12 __ 0,1.2471,591.0,591 - Ackerland aus der Erzeugung genommen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,40,42-0,2.4873,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,41,01-0,0.3511,182.0,182 - Buchweizen,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2025,42,6-0,5.1897,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,43,02-0,3.029,433.0,433 - Luzerne-Gras,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,44,03-0,7.4522,655.0,655 - Kreuzkümmel ,Gewuerzproduktion,Agrarantrag / Flaechenverzeichnis
+2025,45,04-0,7.0536,157.0,157 - Sommertriticale,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,46,05-1,14.7334,411.0,411 - Silomais (als Hauptfutter),Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,47,06-0,21.6504,657.0,657 - Koriander,Gewuerzproduktion,Agrarantrag / Flaechenverzeichnis
+2025,5,13 __ 0,1.4656,411.0,411 - Silomais (als Hauptfutter),Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,7,15 __ 0,6.7028,411.0,411 - Silomais (als Hauptfutter),Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,8,16 __ 0,0.7003,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2025,9,17 __ 0,0.3425,422.0,422 - Kleegras,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,1,10 __ 0 DreieckMerschw,0.2357,549.0,549 - Stilllegung für Naturschutz und Landschaftspflege (5-Jahresprogramm) (auf AL),Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,11,20 __ 0 Göschelschlag,9.192,143.0,143 - Sommerhafer,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,12,22 __ 0_StreifBahn,0.2427,549.0,549 - Stilllegung für Naturschutz und Landschaftspflege (5-Jahresprogramm) (auf AL),Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,14,5 __ 0 Naundörf Richard,1.7808,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,15,7 __ 0 Rosenmühlenstraße,0.7896,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,17,12-2 Streifen Australien,0.4451,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,18,31-0 Korde 2,2.6136,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,19,33-0 Korde 1,2.4634,143.0,143 - Sommerhafer,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,20,28-1 Feldweg,0.167,591.0,591 - Ackerland aus der Erzeugung genommen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,21,32-0 Korde 3,0.8943,182.0,182 - Buchweizen,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2026,22,34-0 Sandschlag,1.4381,115.0,115 - Winterweichweizen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,23,36-0 Anlage Naundörfchen,0.1184,423.0,"423 - Luzerne, Hopfenklee/Gelbklee, Bastardluzerne/Sandluzerne",Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,24,35-0 Wiese Naundörfchen,0.7466,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,25,38-0 Wacker 1,11.3026,115.0,115 - Winterweichweizen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,28,38-1 Kolping,2.8451,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,29,39-0 Kolping Dreieck,0.7128,143.0,143 - Sommerhafer,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,30,40-0 Wacker 2,8.4684,115.0,115 - Winterweichweizen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,31,41-0 Goltzscha Busch,3.1793,143.0,143 - Sommerhafer,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,32,42-0 Goltzscha Scheune,3.5336,143.0,143 - Sommerhafer,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,33,6-0 Kleingartenanlage,5.1872,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,34,02-0 Born Andy,2.0533,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,38,06-0 Gessen,21.6504,657.0,657 - Koriander,Gewuerzproduktion,Agrarantrag / Flaechenverzeichnis
+2026,39,01-0 Toralf,0.3511,591.0,591 - Ackerland aus der Erzeugung genommen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,40,03-0 Medessener Graben,7.4476,657.0,657 - Koriander,Gewuerzproduktion,Agrarantrag / Flaechenverzeichnis
+2026,41,Arno-1,0.9167,143.0,143 - Sommerhafer,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,42,Auenwiese,0.3049,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,43,36-1 Anlage Streifen,0.2963,602.0,602 - Kartoffeln (Speise),Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2026,44,Arno-2,0.6017,424.0,424 - Ackergras,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,45,Holzland,10.8767,156.0,156 - Wintertriticale,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,46,Kaiser´s Weinberg,5.7947,121.0,"121 - Winterroggen, Winter-Waldstaudenroggen",Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,47,Taubenheim,4.0469,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,48,20_1Gösche,3.3945,115.0,115 - Winterweichweizen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,49,34_1_Sandschlag_2,0.9055,657.0,657 - Koriander,Gewuerzproduktion,Agrarantrag / Flaechenverzeichnis
+2026,5,13 __ 0 Aue Merschwitz,1.4656,143.0,143 - Sommerhafer,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,50,36_1AnlagN,1.7407,657.0,657 - Koriander,Gewuerzproduktion,Agrarantrag / Flaechenverzeichnis
+2026,52,Quere,6.6502,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,53,Schneider Bahn,7.186,156.0,156 - Wintertriticale,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,54,Porsch Blatt rechts,24.7475,393.0,393 - Leindotter,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2026,55,Porsch Blatt links,15.5516,393.0,393 - Leindotter,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2026,56,großer Bäckerweg,1.9749,591.0,591 - Ackerland aus der Erzeugung genommen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,57,Baecker-klein,0.952,591.0,591 - Ackerland aus der Erzeugung genommen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,58,Trafo-Blatt,1.5267,591.0,591 - Ackerland aus der Erzeugung genommen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,59,Spitze Ziemann,3.0012,393.0,393 - Leindotter,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2026,60,Quaas,9.242,393.0,393 - Leindotter,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2026,61,Hoelle-2,12.8613,393.0,393 - Leindotter,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2026,62,Bullenstall,5.345,393.0,393 - Leindotter,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2026,63,Kirschstein,10.0926,393.0,393 - Leindotter,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2026,64,Kuhstall,6.1985,591.0,591 - Ackerland aus der Erzeugung genommen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,65,Denkmal-Zott,4.4473,393.0,393 - Leindotter,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2026,66,Weinberg-Streif,0.7214,591.0,591 - Ackerland aus der Erzeugung genommen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,67,Duerrwiese,2.9841,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,68,Alm,1.8289,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,69,Huehnerwiese-3,1.0819,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,70,Grundwiese,2.5737,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,71,Ranch-hinter,8.8153,121.0,"121 - Winterroggen, Winter-Waldstaudenroggen",Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,72,Goltzscha Hühnerfarm,2.1244,143.0,143 - Sommerhafer,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,73,Trentsch,1.0003,591.0,591 - Ackerland aus der Erzeugung genommen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,74,Goltz-Koppel-1,0.9783,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,75,Goltz-Koppel-3,0.8094,452.0,452 - Mähweiden,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,76,Schneider-gross,48.0633,115.0,115 - Winterweichweizen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,77,Muenchsberg,3.1765,131.0,131 - Wintergerste,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis
+2026,78,3-Teiche,4.0415,775.0,775 - Kornblumen,Andere Sonderkulturen,Agrarantrag / Flaechenverzeichnis
+2026,9,18 __ 0 Goltzscha Ossi,4.6867,115.0,115 - Winterweichweizen,Sonstige Flaechen,Agrarantrag / Flaechenverzeichnis

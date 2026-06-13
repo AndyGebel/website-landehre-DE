@@ -1,0 +1,365 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const email = "info@landehre.com";
+const phoneDisplay = "+49 1514 2495353";
+const phoneHref = "tel:+4915142495353";
+const whatsappHref = "https://wa.me/4915142495353";
+
+const corianderProof = [
+  {
+    label: "Ernte 2025",
+    text: "Gemahlener Koriander aus aktueller Partie, sofort ab Lager verfügbar.",
+  },
+  {
+    label: "Fertig gemahlen",
+    text: "Direkt einsetzbar für Rezepturtests, Produktentwicklung und Serienmengen.",
+  },
+  {
+    label: "Laborgeprüft",
+    text: "Zur Partie liegt ein Laborprotokoll vor; Nachweis und Spezifikation auf Anfrage.",
+  },
+  {
+    label: "1-25 kg",
+    text: "Testmengen, Kleinserien und Produktionsgebinde für gewerbliche Abnehmer.",
+  },
+];
+
+const industries = [
+  {
+    name: "Naturkosmetik- & Seifenmanufakturen",
+    application:
+      "Mikroplastikfreie Peeling-Komponente für kaltverseifte Seifen, Duschgele, Badesalze und Fußbäder.",
+    pack: "1 kg Testgebinde, danach 5-10 kg",
+    argument: "Dokumentierte Rohstoffsicherheit und regionale Herkunft als Premiumargument.",
+  },
+  {
+    name: "Lohnabfüller & Contract Manufacturer",
+    application:
+      "Zentraler Rohstoff für Private-Label-Rezepturen, Shampoos, Peelings oder Tierpflegeprodukte.",
+    pack: "10-25 kg",
+    argument: "Laborprotokoll und klare Herkunft erleichtern Rohstofffreigabe und Compliance.",
+  },
+  {
+    name: "Räucherwerk & Aromatherapie",
+    application:
+      "Würzige Komponente für Räucherpulver, Räucherkegel, Potpourri und Duftsäckchen.",
+    pack: "5-25 kg",
+    argument: "Optisch unkritischer Rohstoff mit starkem Mengenpotenzial für Duft- und Räuchersortimente.",
+  },
+  {
+    name: "Natur- & Bio-Tierpflege-Hersteller",
+    application:
+      "Pflanzlicher Zusatz für Tiershampoos, Trockenpflegepuder und natürliche Pflegekonzepte.",
+    pack: "5-10 kg",
+    argument: "Interessant für Marken, die saubere und dokumentierte Inhaltsstoffe einkaufen.",
+  },
+  {
+    name: "DIY- & Handwerks-Großhändler",
+    application:
+      "Rohstoff für Seifenkurs-Anbieter, Duft- und Bastelsortimente, Kerzenzubehör und Kreativshops.",
+    pack: "1-5 kg",
+    argument: "Guter Einstieg über kleine Gebinde, Musterlisten und wiederkehrende Standardpartien.",
+  },
+];
+
+const workPoints = [
+  "Laborprotokoll und Chargenangaben können für die Rohstoffprüfung bereitgestellt werden.",
+  "Muster- und Testmengen ab 1 kg helfen Herstellern, Rezepturen und Haptik zu prüfen.",
+  "Serienmengen in 5 kg, 10 kg oder 25 kg lassen sich je nach Verfügbarkeit abstimmen.",
+  "Direkter Kontakt zum sächsischen Erzeuger verkürzt Rückfragen zu Herkunft, Qualität und Menge.",
+];
+---
+
+<BaseLayout
+  title="Regionale Gewürze aus Sachsen - Landehre Christian Peschel"
+  description="Koriander, Kümmel, Anis und Leindotter aus Sachsen. Gemahlener Koriander Ernte 2025 ist sofort ab Lager für B2B-Hersteller verfügbar."
+>
+  <section class="hero">
+    <div class="shell hero-grid">
+      <div class="hero-copy">
+        <h1>Regionale Gewürze aus Sachsen</h1>
+        <p class="lead">
+          Koriander, Kümmel und Anis aus verantwortungsvollem Anbau mit
+          möglichst wenig Pflanzenschutz. Zur Ernte 2026 bieten wir außerdem
+          Leindotter für den industriellen Gebrauch an.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#anfrage">Gewürze anfragen</a>
+          <a class="button button-whatsapp" href={whatsappHref}>Per WhatsApp schreiben</a>
+        </div>
+        <dl class="hero-facts" aria-label="Betriebs- und Angebotskennzahlen">
+          <div>
+            <dt>300 ha</dt>
+            <dd>Gesamtanbaufläche</dd>
+          </div>
+          <div>
+            <dt>125 ha</dt>
+            <dd>Sonderkulturen</dd>
+          </div>
+          <div>
+            <dt>2019</dt>
+            <dd>Gründungsjahr</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="hero-media">
+        <img src="/images/hero-desktop.webp" width="1920" height="944" alt="Christian Peschel auf landwirtschaftlicher Erntetechnik" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section featured-product" id="koriander-2025">
+    <div class="shell featured-product-grid">
+      <div class="featured-copy">
+        <h2>Gemahlener Koriander für Hersteller</h2>
+        <p>
+          Ernte 2025, sofort ab Lager, fertig gemahlen. Für Hersteller und
+          Manufakturen, die einen regionalen, dokumentierten Rohstoff aus
+          Sachsen suchen.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#anfrage">Koriander Ernte 2025 anfragen</a>
+          <a class="button button-secondary" href="#anfrage">Leindotter/Koriander Ernte 2026 anfragen.</a>
+          <a class="button button-whatsapp" href={whatsappHref}>Menge per WhatsApp klären</a>
+        </div>
+      </div>
+      <div class="availability-panel">
+        <h3>Sofort verfügbar</h3>
+        <dl>
+          <div>
+            <dt>Status</dt>
+            <dd>fertig gemahlen</dd>
+          </div>
+          <div>
+            <dt>Gebinde</dt>
+            <dd>1 bis 25 Kilogramm</dd>
+          </div>
+          <div>
+            <dt>Nachweis</dt>
+            <dd>Laborprotokoll auf Anfrage</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="proof-grid featured-proof">
+        {corianderProof.map((point) => (
+          <article class="proof-card">
+            <span>{point.label}</span>
+            <p>{point.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="positioning section-band">
+    <div class="shell split-section">
+      <div>
+        <h2>Dokumentierter Rohstoff aus regionaler Herkunft.</h2>
+      </div>
+      <div class="copy-column">
+        <p>
+          Für einkaufende Hersteller zählt vor allem, dass Herkunft, Qualität
+          und Laborprüfung sauber nachvollziehbar sind. Landehre liefert dafür
+          einen direkten Ansprechpartner statt anonymer Handelsware.
+        </p>
+        <p>
+          Landehre führt kein Bio-Siegel. Der Anspruch bleibt:
+          verantwortungsvoll anbauen, Pflanzenschutz so weit wie möglich
+          reduzieren und eine ehrliche, prüfbare Rohstoffbasis liefern.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="branchen">
+    <div class="shell">
+      <div class="section-heading">
+        <h2>Fokus auf Hersteller, Manufakturen und Abfüller</h2>
+        <p>
+          Der gemahlene Koriander passt besonders zu Unternehmen, die
+          dokumentierte pflanzliche Rohstoffe für Nischenprodukte einkaufen.
+        </p>
+      </div>
+      <div class="industry-grid">
+        {industries.map((industry) => (
+          <article class="industry-card">
+            <div class="seed-mark" aria-hidden="true"></div>
+            <h3>{industry.name}</h3>
+            <dl>
+              <div>
+                <dt>Anwendung</dt>
+                <dd>{industry.application}</dd>
+              </div>
+              <div>
+                <dt>Gebinde</dt>
+                <dd>{industry.pack}</dd>
+              </div>
+              <div>
+                <dt>Kaufargument</dt>
+                <dd>{industry.argument}</dd>
+              </div>
+            </dl>
+          </article>
+        ))}
+      </div>
+      <div class="inline-cta">
+        <p>Passende Anwendung oder Gebindegröße prüfen?</p>
+        <a class="button button-whatsapp" href={whatsappHref}>Gemahlenen Koriander per WhatsApp anfragen</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="arbeitsweise">
+    <div class="shell work-grid">
+      <div>
+        <h2>Was Hersteller bekommen</h2>
+        <p>
+          Landehre liefert keine austauschbare Werbesprache, sondern die
+          Informationen, die Einkauf, Produktentwicklung und Rohstoffprüfung
+          brauchen: Herkunft, Charge, Laborprotokoll und klare Gebinde.
+        </p>
+        <a class="button button-light" href="#anfrage">Muster & Verfügbarkeit klären</a>
+      </div>
+      <ul class="work-list">
+        {workPoints.map((point) => <li>{point}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="betrieb">
+    <div class="shell about-grid">
+      <div class="about-media">
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube-nocookie.com/embed/9fMt_pX1QQI?si=qHtLm5HYLZThTtxs"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <div class="about-copy">
+        <h2>Christian Peschel, Gewürze aus Sachsen</h2>
+        <p>
+          Seit der Gründung von Landehre im Jahr 2019 baut Christian Peschel den
+          Betrieb Schritt für Schritt aus. Der Schwerpunkt liegt auf
+          300 ha Gesamtanbaufläche, davon 125 ha Sonderkulturen wie Gewürze,
+          Lein und Leindotter, deren Herkunft gewerbliche Kunden nachvollziehen
+          können.
+        </p>
+        <p>
+          Neben Koriander, Kümmel und Anis kommt zur Ernte 2026 Leindotter für
+          den industriellen Gebrauch hinzu. Die aktuelle Korianderpartie steht
+          sofort als gemahlener B2B-Rohstoff zur Verfügung.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section inquiry-section" id="anfrage">
+    <div class="shell inquiry-grid">
+      <div>
+        <h2>Gemahlenen Koriander anfragen</h2>
+        <p>
+          Schreiben Sie kurz, für welche Branche, Anwendung und Gebindegröße der
+          Koriander interessant ist. Laborprotokoll, Muster und verfügbare Mengen
+          können direkt abgestimmt werden.
+        </p>
+        <div class="contact-stack">
+          <a href={`mailto:${email}`}>{email}</a>
+          <a href={phoneHref}>{phoneDisplay}</a>
+          <a href={whatsappHref}>Laborprotokoll & Muster per WhatsApp anfragen</a>
+        </div>
+      </div>
+
+      <form class="inquiry-form" data-inquiry-form>
+        <label>
+          <span>Name *</span>
+          <input name="name" required autocomplete="name" />
+        </label>
+        <label>
+          <span>Unternehmen</span>
+          <input name="company" autocomplete="organization" />
+        </label>
+        <label>
+          <span>E-Mail *</span>
+          <input name="email" type="email" required autocomplete="email" />
+        </label>
+        <label>
+          <span>Telefon</span>
+          <input name="phone" autocomplete="tel" />
+        </label>
+        <label>
+          <span>Branche / Interesse</span>
+          <select name="interest">
+            <option>Gemahlener Koriander Ernte 2025</option>
+            <option>Naturkosmetik & Seifen</option>
+            <option>Lohnabfüllung / Contract Manufacturing</option>
+            <option>Räucherwerk & Aromatherapie</option>
+            <option>Natur- & Bio-Tierpflege</option>
+            <option>DIY- & Handwerks-Großhandel</option>
+            <option>Leindotter/Koriander Ernte 2026</option>
+            <option>Leindotter Ernte 2026 / industrieller Gebrauch</option>
+            <option>Andere Anwendung</option>
+          </select>
+        </label>
+        <label>
+          <span>Gewünschtes Gebinde</span>
+          <input name="quantity" placeholder="z. B. 1 kg Muster, 10 kg, 25 kg" />
+        </label>
+        <label class="full-field">
+          <span>Nachricht *</span>
+          <textarea name="message" required rows="5" placeholder="Welche Anwendung, gewünschte Menge und welcher Zeitraum sind interessant?"></textarea>
+        </label>
+        <div class="form-actions">
+          <button class="button button-primary" type="submit">B2B-Anfrage senden</button>
+          <a class="button button-whatsapp" href={whatsappHref}>Muster & Gebinde klären</a>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section final-cta">
+    <div class="shell final-cta-inner">
+      <h2>Regionale Rohstoffe direkt vom Erzeuger anfragen.</h2>
+      <p>
+        Für gemahlenen Koriander Ernte 2025, kommende Gewürzpartien oder
+        Leindotter Ernte 2026: ein kurzer Kontakt reicht, um Laborprotokoll,
+        Gebinde, Preis und Verfügbarkeit zu klären.
+      </p>
+      <div class="hero-actions">
+        <a class="button button-primary" href={`mailto:${email}`}>B2B-Anfrage senden</a>
+        <a class="button button-whatsapp" href={whatsappHref}>Per WhatsApp schreiben</a>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    const form = document.querySelector("[data-inquiry-form]");
+    if (form) {
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const data = new FormData(form);
+        const lines = [
+          "Neue B2B-Anfrage ueber landehre.com",
+          "",
+          `Name: ${data.get("name") || ""}`,
+          `Unternehmen: ${data.get("company") || ""}`,
+          `E-Mail: ${data.get("email") || ""}`,
+          `Telefon: ${data.get("phone") || ""}`,
+          `Branche / Interesse: ${data.get("interest") || ""}`,
+          `Gewuenschtes Gebinde: ${data.get("quantity") || ""}`,
+          "",
+          "Nachricht:",
+          `${data.get("message") || ""}`,
+        ];
+        const subject = encodeURIComponent("B2B-Anfrage Landehre");
+        const body = encodeURIComponent(lines.join("\n"));
+        window.location.href = `mailto:info@landehre.com?subject=${subject}&body=${body}`;
+      });
+    }
+  </script>
+</BaseLayout>
