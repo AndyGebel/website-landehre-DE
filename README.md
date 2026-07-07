@@ -17,6 +17,12 @@ npm run dev
 npm run build
 ```
 
+## Analytics
+
+Microsoft Clarity wird zur Build-Zeit aktiviert, wenn
+`PUBLIC_CLARITY_PROJECT_ID` in der Build-Umgebung gesetzt ist. Der Wert ist
+öffentlich und wird in den Client-Bundle eingebettet.
+
 Hostinger-Default:
 
 - Framework: Astro

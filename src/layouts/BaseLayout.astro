@@ -37,6 +37,15 @@ const whatsappHref = "https://wa.me/4915142495353";
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content="https://landehre.de/images/b2b/packaging-lineup-placeholder.webp" />
     <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      const clarityProjectId = import.meta.env.PUBLIC_CLARITY_PROJECT_ID?.trim();
+
+      if (clarityProjectId) {
+        import("@microsoft/clarity").then(({ default: Clarity }) => {
+          Clarity.init(clarityProjectId);
+        });
+      }
+    </script>
     <style is:inline>
       :root {
         --ink: #17223b;
