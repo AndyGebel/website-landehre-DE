@@ -1,0 +1,63 @@
+name: Static Hostinger build
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: landehre-de-static-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Use Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build static site
+        run: npm run build
+
+      - name: Verify published files
+        run: |
+          test -f dist/index.html
+          test -f dist/angebote/index.html
+          test -f dist/impressum/index.html
+          test -f dist/datenschutz/index.html
+          test -f dist/danke/index.html
+          test -f dist/.htaccess
+          test ! -e dist/src
+          test ! -e dist/package.json
+
+      - name: Publish static deploy branch
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir publish
+          cp -a dist/. publish/
+          touch publish/.nojekyll
+          cd publish
+          git init
+          git checkout -b hostinger-static
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --all
+          git commit -m "Static Hostinger build ${GITHUB_SHA}"
+          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push --force origin hostinger-static

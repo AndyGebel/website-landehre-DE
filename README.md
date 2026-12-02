@@ -23,13 +23,13 @@ Microsoft Clarity wird zur Build-Zeit aktiviert, wenn
 `PUBLIC_CLARITY_PROJECT_ID` in der Build-Umgebung gesetzt ist. Der Wert ist
 öffentlich und wird in den Client-Bundle eingebettet.
 
-Hostinger-Default:
+Der Quellcode liegt auf `main`. GitHub Actions führt dort mit Node.js 24 einen
+Clean-Install (`npm ci`) und `npm run build` aus und veröffentlicht ausschließlich
+den Inhalt von `dist/` auf dem Branch `hostinger-static`.
 
-- Framework: Astro
-- Install command: `npm install`
-- Build command: `npm run build`
-- Output directory: `dist`
-- Entry file: leer lassen
+Hostinger muss `hostinger-static` mit dem Root-Verzeichnis `public_html` deployen.
+Der Branch `main` darf nicht direkt nach `public_html` kopiert werden: Er enthält
+Astro-Quellcode, aber keine auslieferbare `index.html`.
 
 ## Domain und Formular
 
