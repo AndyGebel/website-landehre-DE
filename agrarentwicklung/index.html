@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LWB Landehre: Anbaufläche und Spezialkulturen 2023-2026</title>
+  <meta name="description" content="Entwicklung der bewirtschafteten Fläche und Spezialkulturen von LWB Landehre 2023 bis 2026.">
+  <style>
+    :root {
+      --ink: #1f2430;
+      --muted: #5f6878;
+      --line: #dfe4ec;
+      --paper: #fcfcfd;
+      --panel: #ffffff;
+      --blue: #5477c4;
+      --orange: #cc6f47;
+      --olive: #71b436;
+      --gold: #b8a037;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, Aptos, "Segoe UI", Arial, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    .hero {
+      min-height: 72vh;
+      display: grid;
+      align-items: end;
+      position: relative;
+      color: #fff;
+      background:
+        linear-gradient(180deg, rgba(15, 20, 27, .18) 0%, rgba(15, 20, 27, .78) 82%),
+        url("../images/hero-desktop.webp") center/cover no-repeat;
+      padding: clamp(32px, 6vw, 84px);
+    }
+    .hero-inner { max-width: 1060px; }
+    .kicker {
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      font-size: .78rem;
+      font-weight: 700;
+      color: #ffe15b;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(2.4rem, 7vw, 5.8rem);
+      line-height: .95;
+      max-width: 980px;
+      margin: 0 0 24px;
+      letter-spacing: 0;
+    }
+    .lede {
+      max-width: 760px;
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      color: rgba(255,255,255,.88);
+      margin: 0;
+    }
+    main { max-width: 1180px; margin: 0 auto; padding: 56px 24px 78px; }
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 44px;
+    }
+    .metric {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+      min-height: 136px;
+    }
+    .metric small { display: block; color: var(--muted); font-weight: 700; margin-bottom: 10px; }
+    .metric strong { display: block; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1; }
+    .metric span { display: block; color: var(--muted); margin-top: 10px; font-size: .94rem; }
+    section { margin: 52px 0; }
+    h2 { font-size: clamp(1.6rem, 3vw, 2.25rem); line-height: 1.1; margin: 0 0 12px; }
+    .section-copy { max-width: 850px; color: var(--muted); margin: 0 0 24px; font-size: 1.03rem; }
+    .chart {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: clamp(12px, 2vw, 20px);
+      margin: 20px 0 12px;
+    }
+    .chart img { display: block; width: 100%; height: auto; }
+    .note { color: var(--muted); font-size: .92rem; }
+    .two-col {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      display: table;
+      font-size: .94rem;
+    }
+    th, td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; }
+    th { color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; }
+    tr:last-child td { border-bottom: 0; }
+    .source {
+      border-top: 1px solid var(--line);
+      padding-top: 26px;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .pill { border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px; background: #fff; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 840px) {
+      .summary, .two-col { grid-template-columns: 1fr; }
+      .hero { min-height: 78vh; background-image: linear-gradient(180deg, rgba(15, 20, 27, .2) 0%, rgba(15, 20, 27, .82) 86%), url("../images/hero-mobile.webp"); }
+      main { padding-left: 18px; padding-right: 18px; }
+      table { display: block; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="kicker">LWB Landehre · Anbauentwicklung</div>
+      <h1>Von 62 auf 311 Hektar in vier Antragsjahren</h1>
+      <p class="lede">Die Flächendaten zeigen den Wachstumspfad des Betriebs und die Verschiebung zu Gewürzproduktion, Leindotter, Kornblumen und weiteren Spezialkulturen.</p>
+    </div>
+  </header>
+  <main>
+    <div class="summary" aria-label="Kennzahlen">
+      <div class="metric"><small>Fläche 2026</small><strong>310,9 ha</strong><span>eingereichter Agrarantrag 2026</span></div>
+      <div class="metric"><small>Wachstum</small><strong>5,0x</strong><span>gegenüber 2023/2024-Ist-Stand</span></div>
+      <div class="metric"><small>Gewürzproduktion 2026</small><strong>31,7 ha</strong><span>im Agrarantrag: Koriander</span></div>
+      <div class="metric"><small>Spezialkulturen 2026</small><strong>39,3 %</strong><span>Gewürze plus weitere Sonderkulturen</span></div>
+    </div>
+
+    <section>
+      <h2>Die Betriebsfläche wächst stark, der Sprung 2026 ist strukturell</h2>
+      <p class="section-copy">Von 2023 bis 2026 steigt die ausgewiesene Flächenbasis von 62,0 ha auf 310,9 ha. Die 2026er Zahl stammt aus dem eingereichten Agrarantrag; sie sollte für aktuelle öffentliche Aussagen und neue Kalkulationen als führender Stand verwendet werden.</p>
+      <figure class="chart">
+        <img src="assets/flaechenentwicklung_total.png" alt="Balkendiagramm der bewirtschafteten Fläche von 2023 bis 2026">
+      </figure>
+    </section>
+
+    <section>
+      <h2>Gewürze bleiben Profil, 2026 verbreitert sich das Spezialkultur-Portfolio</h2>
+      <p class="section-copy">2025 konzentriert sich die Spezialproduktion stark auf Gewürze. 2026 verschiebt sich der Schwerpunkt: Koriander bleibt sichtbar, zugleich kommen rund 85 ha Leindotter sowie Kornblumen, Buchweizen und Speisekartoffeln als weitere Spezial- und Nischenkulturen hinzu.</p>
+      <figure class="chart">
+        <img src="assets/kulturmix_stack.png" alt="Gestapeltes Balkendiagramm mit Gewürzproduktion, anderen Sonderkulturen und sonstigen Flächen je Jahr">
+      </figure>
+      <figure class="chart">
+        <img src="assets/sonderkultur_anteile.png" alt="Gestapeltes Anteilsdiagramm für Gewürze und Sonderkulturen von 2023 bis 2026">
+      </figure>
+      <p class="note">Arbeitsdefinition: Gewürzproduktion umfasst Kümmel, Kreuzkümmel, Anis und Koriander. Andere Sonderkulturen umfassen hier die im Antrag ausgewiesenen Nischen-/Spezialkulturen Buchweizen, Lupinen, Leindotter, Möhren/Kartoffeln und Kornblumen.</p>
+    </section>
+
+    <section class="two-col">
+      <div>
+        <h2>Der 2026er Agrarantrag zeigt Leindotter als größte Spezialkultur</h2>
+        <p class="section-copy">Die Top-10-Kulturarten machen sichtbar, dass die 2026er Fläche nicht nur größer, sondern auch anders zusammengesetzt ist. Leindotter steht direkt hinter Winterweichweizen und vor Koriander.</p>
+        <div class="pill-row">
+          <span class="pill">Leindotter: 85,3 ha</span>
+          <span class="pill">Winterweichweizen: 77,4 ha</span>
+          <span class="pill">Koriander: 31,7 ha</span>
+          <span class="pill">Wintergerste: 29,6 ha</span>
+        </div>
+      </div>
+      <figure class="chart">
+        <img src="assets/kulturen_2026_top10.png" alt="Horizontales Balkendiagramm der zehn flächenstärksten Kulturarten 2026">
+      </figure>
+    </section>
+
+    <section>
+      <h2>Datenbasis für die Veröffentlichung</h2>
+      <p class="section-copy">Die Auswertung ist bewusst knapp genug für die Homepage, aber nachvollziehbar: 2024 bis 2026 stammen aus den lokalen Flächenverzeichnissen bzw. dem eingereichten Agrarantrag. Für 2023 lag im Projektordner kein eigenständiger Agrarantrags-CSV vor; der Punkt nutzt deshalb den dokumentierten Ist-Zustand 2023/2024 aus der Finanzanalyse.</p>
+      <table>
+        <thead><tr><th>Jahr</th><th>Kategorie</th><th>Fläche</th><th>Anteil</th></tr></thead>
+        <tbody>
+          <tr><td>2023</td><td>Gewürzproduktion</td><td>11,0000 ha</td><td>17,7 %</td></tr><tr><td>2023</td><td>Sonstige Flächen</td><td>51,0000 ha</td><td>82,3 %</td></tr><tr><td>2024</td><td>Andere Sonderkulturen</td><td>24,7774 ha</td><td>27,1 %</td></tr><tr><td>2024</td><td>Gewürzproduktion</td><td>5,9339 ha</td><td>6,5 %</td></tr><tr><td>2024</td><td>Sonstige Flächen</td><td>60,6987 ha</td><td>66,4 %</td></tr><tr><td>2025</td><td>Andere Sonderkulturen</td><td>1,2867 ha</td><td>1,0 %</td></tr><tr><td>2025</td><td>Gewürzproduktion</td><td>54,0418 ha</td><td>40,3 %</td></tr><tr><td>2025</td><td>Sonstige Flächen</td><td>78,7359 ha</td><td>58,7 %</td></tr><tr><td>2026</td><td>Andere Sonderkulturen</td><td>90,5206 ha</td><td>29,1 %</td></tr><tr><td>2026</td><td>Gewürzproduktion</td><td>31,7442 ha</td><td>10,2 %</td></tr><tr><td>2026</td><td>Sonstige Flächen</td><td>188,6006 ha</td><td>60,7 %</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <p class="source">Quelle: LWB-Landehre-Projektunterlagen, Flächenverzeichnisse/Agraranträge 2024-2026 und Finanzanalyse Ist-Zustand 2023/2024. Stand der Auswertung: 12.06.2026. Die zugrunde liegenden CSV-Auszüge liegen in <code>agrarentwicklung/data</code>.</p>
+  </main>
+</body>
+</html>
